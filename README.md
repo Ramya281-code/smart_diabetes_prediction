@@ -1,0 +1,1 @@
+# smart_diabetes_prediction
